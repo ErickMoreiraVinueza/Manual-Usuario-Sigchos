@@ -1,0 +1,64 @@
+# Sección Administración para Emprendedores
+
+## Panel de Administración
+
+Esta es la interfaz principal del panel de administración de **ECommerce Sigchos**, diseñada para que el administrador del sistema gestione todos los aspectos de la plataforma, desde productos y categorías hasta ventas e inventario, incluido un dashboard para observar métricas.
+
+1. **Menú principal de gestión (lado izquierdo)**
+
+   Secciones disponibles para administrar:
+   - **Dashboard**: Visualización de métricas y estadísticas.
+
+    **Métricas y estadísticas principales del Dashboard**
+
+    Tres tarjetas con KPIs clave:
+
+    **a. Productos Activos**
+    - **24**: Número de productos en curso.
+
+    **b. Ventas Hoy**
+    - **8**: Número de ventas realizadas en el día actual.
+
+    **c. Total de Ingresos**
+    - **$15,480.00**: Suma total de ingresos generados durante el mes.
+
+![Panel de administración principal de ECommerce Sigchos](imagenes/adminpanel.png)
+
+   - **Usuarios**: Gestión de usuarios registrados en el Ecommerce, permitiendo acciones como agregar un nuevo usuario, ver detalles, editar sus datos, desactivarlo o eliminarlo.
+
+![Panel de administración de usuarios de ECommerce Sigchos](imagenes/adminusuarios.png)
+
+   - **Productos**: Gestión del catálogo de productos completo en el Ecommerce, permitiendo acciones como agregar un nuevo producto, ver detalles, editar o eliminarlo.
+
+![Panel de administración de productos de ECommerce Sigchos](imagenes/adminproductos.png)
+
+   - **Categorías**: Administración de categorías de productos del Ecommerce, permitiendo acciones como agregar una nueva categoría, ver detalles, editar o eliminarla.
+
+![Panel de administración de categorías de ECommerce Sigchos](imagenes/admincategorias.png)
+
+   - **Empresas**: Gestión de emprendedores/empresas asociadas, permitiendo acciones como agregar una nueva empresa, ver detalles, editar o eliminarla.
+
+![Panel de administración principal de empresas de ECommerce Sigchos](imagenes/adminempresas.png)
+
+   - **Inventario**: Control de stock y disponibilidad, permitiendo acciones como editar el inventario o realizar un ajuste rápido, además el administrador tiene la opción extra de realizar un ajuste masivo.
+
+![Panel de administración principal de inventario de ECommerce Sigchos](imagenes/admininventarios.png)
+
+   - **Ventas**: Visualización y gestión de pedidos para realizar seguimiento de los pedidos completados, cancelados, etc. Además permite acciones como como ver detalles, completar la venta y cancelarla.
+
+![Panel de administración principal de ventas de ECommerce Sigchos](imagenes/adminventas.png)
+
+### Función:
+En resumen, este panel permite al administrador:
+
+- Acceder a todas las herramientas de gestión de la plataforma.
+- Monitorear el desempeño comercial en tiempo real.
+- Gestionar el catálogo completo de productos.
+- Administrar empresas y categorías asociadas.
+- Controlar inventarios y disponibilidad de productos.
+- Supervisar y procesar ventas y pedidos.
+- Ver métricas clave de desempeño del negocio.
+
+
+
+

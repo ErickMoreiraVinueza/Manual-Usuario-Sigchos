@@ -1,0 +1,322 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Manual de Usuario",
+    "section": "",
+    "text": "Prefacio\nEste manual describe las principales pantallas, flujos de usuario y funcionalidades básicas para usar la plataforma: creación de cuenta, búsqueda y compra de productos, gestión del carrito y el proceso de pago, además del panel de administración para emprendedores.",
+    "crumbs": [
+      "Prefacio"
+    ]
+  },
+  {
+    "objectID": "index.html#propósito-del-manual",
+    "href": "index.html#propósito-del-manual",
+    "title": "Manual de Usuario",
+    "section": "Propósito del Manual",
+    "text": "Propósito del Manual\nEste manual de usuario pretende brindar instrucciones claras y prácticas para interactuar con la plataforma de comercio electrónico: navegación, búsqueda, compra y administración básica.",
+    "crumbs": [
+      "Prefacio"
+    ]
+  },
+  {
+    "objectID": "index.html#contenido",
+    "href": "index.html#contenido",
+    "title": "Manual de Usuario",
+    "section": "Contenido",
+    "text": "Contenido\n\nPantalla principal y personalización\nGestión de cuentas (registro, inicio de sesión, perfil)\nVisualización y filtrado de productos\nCarrito de compras y proceso de pago (envío, revisión, pago, confirmación)\nPanel de administración: dashboard y estadísticas de ventas",
+    "crumbs": [
+      "Prefacio"
+    ]
+  },
+  {
+    "objectID": "index.html#audiencia",
+    "href": "index.html#audiencia",
+    "title": "Manual de Usuario",
+    "section": "Audiencia",
+    "text": "Audiencia\nEste manual está dirigido a:\n\nUsuarios finales que realizarán compras.\nEmprendedores que administran su catálogo y ventas.",
+    "crumbs": [
+      "Prefacio"
+    ]
+  },
+  {
+    "objectID": "index.html#requisitos-previos",
+    "href": "index.html#requisitos-previos",
+    "title": "Manual de Usuario",
+    "section": "Requisitos Previos",
+    "text": "Requisitos Previos\nPara trabajar con este sistema se requiere conocimientos en:\n\nProgramación en Java (Spring Boot, JPA)\nDesarrollo frontend con React y Next.js\nBases de datos relacionales (PostgreSQL)\nArquitectura de microservicios\nControl de versiones con Git",
+    "crumbs": [
+      "Prefacio"
+    ]
+  },
+  {
+    "objectID": "index.html#versión-del-manual",
+    "href": "index.html#versión-del-manual",
+    "title": "Manual de Usuario",
+    "section": "Versión del Manual",
+    "text": "Versión del Manual\n\nVersión: 1.0.1\n\nDesarrollado para el GAD Municipal del Cantón Sigchos\nÚltima actualización: hoy",
+    "crumbs": [
+      "Prefacio"
+    ]
+  },
+  {
+    "objectID": "01-introduccion.html",
+    "href": "01-introduccion.html",
+    "title": "1  Sección Introducción",
+    "section": "",
+    "text": "1.1 Contexto del Proyecto\nEl Sistema de Comercio Electrónico para los Emprendimientos del Cantón Sigchos surge como respuesta a la necesidad de fortalecer el desarrollo económico local mediante la digitalización del comercio de los emprendedores de la zona.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Sección Introducción</span>"
+    ]
+  },
+  {
+    "objectID": "01-introduccion.html#contexto-del-proyecto",
+    "href": "01-introduccion.html#contexto-del-proyecto",
+    "title": "1  Sección Introducción",
+    "section": "",
+    "text": "1.1.1 Cantón Sigchos\nEl cantón Sigchos, ubicado en la provincia de Cotopaxi, Ecuador, se caracteriza por:\n\nEconomía basada en emprendimientos locales.\nProducción artesanal y agrícola.\nLimitado acceso a canales de comercialización digital.\nNecesidad de visibilizar productos locales.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Sección Introducción</span>"
+    ]
+  },
+  {
+    "objectID": "01-introduccion.html#problemática",
+    "href": "01-introduccion.html#problemática",
+    "title": "1  Sección Introducción",
+    "section": "1.2 Problemática",
+    "text": "1.2 Problemática\nLos emprendimientos del cantón Sigchos enfrentan diversos desafíos:\n\nLimitada visibilidad: Los productos artesanales y agrícolas tienen alcance reducido.\nCanales tradicionales: Dependencia de ferias y mercados físicos locales.\nAcceso tecnológico: Falta de plataformas digitales adaptadas a sus necesidades.\nCompetitividad: Dificultad para competir con productos de otros sectores.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Sección Introducción</span>"
+    ]
+  },
+  {
+    "objectID": "01-introduccion.html#solución-propuesta",
+    "href": "01-introduccion.html#solución-propuesta",
+    "title": "1  Sección Introducción",
+    "section": "1.3 Solución Propuesta",
+    "text": "1.3 Solución Propuesta\nEl sistema de comercio electrónico proporciona una plataforma digital que permite:\n\nCatálogo de productos: Exhibición digital con filtros por categorías y empresas.\nGestión de usuarios: Sistema de autenticación segura para los usuarios.\nProcesamiento de pagos: Integración con distintas formas de pago asegurando transacciones seguras.\nGestión de inventario: Control de stock de productos con trazabilidad de movimientos y alertas en caso de bajo stock.\nGestión de ventas: Seguimiento de pedidos con estados y reportes de las ventas realizadas.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Sección Introducción</span>"
+    ]
+  },
+  {
+    "objectID": "02-pantalla-principal.html",
+    "href": "02-pantalla-principal.html",
+    "title": "2  Sección Pantalla Principal",
+    "section": "",
+    "text": "2.1 Vista general\nEsta es la pantalla principal de la plataforma ECommerce Sigchos, un portal digital diseñado para impulsar el comercio local en las comunidades del cañón Sigchos.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Sección Pantalla Principal</span>"
+    ]
+  },
+  {
+    "objectID": "02-pantalla-principal.html#vista-general",
+    "href": "02-pantalla-principal.html#vista-general",
+    "title": "2  Sección Pantalla Principal",
+    "section": "",
+    "text": "Vista general de la página\n\n\n\n2.1.1 Elementos principales visibles:\n\nEncabezado y logotipo\n\nMuestra el nombre del proyecto: ECommerce Sigchos con su logotipo.\nSe muestra la barra de navegación para las secciones de Inicio, Productos, Nosotros y Ubicación.\nSe muestra la barra de búsqueda para encontrar productos de manera más rápida y el ícono de carrito para acceder al carrito de compras.\nSe muestra los botones de Iniciar Sesión y Registrarse.\n\nInformación del proyecto\n\nBajo el título “Emprendimientos y Turismo Rural”, se describe el propósito de la plataforma: promover productos locales, ofrecer información turística actualizada y capacitar en herramientas tecnológicas a las comunidades de la región.\n\nAccesos rápidos\n\nIniciar Sesión: Enlace para acceder al inicio de sesión de usuarios registrados.\n\nConocer Mas: Acceso a más contenido sobre los productos destacados.\n\nSecciones destacadas\n\nTienda Virtual\nTurismo Rural\nCapacitación Digital\nPoblación Beneficiaria\n\n\n\n\n2.1.2 Función:\nEsta vista sirve como punto de entrada principal, desde donde los usuarios pueden:\n\nNavegar a las secciones clave.\nConocer el propósito de la plataforma.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Sección Pantalla Principal</span>"
+    ]
+  },
+  {
+    "objectID": "02-pantalla-principal.html#personalización-de-temas",
+    "href": "02-pantalla-principal.html#personalización-de-temas",
+    "title": "2  Sección Pantalla Principal",
+    "section": "2.2 Personalización de temas",
+    "text": "2.2 Personalización de temas\nAl presionar el ícono de configuración podemos acceder a distintas opciones para personalizar\n\n\n\nSelección Ícono de Configuración\n\n\nOpciones que contiene:\n\nOpción alternar temas con distintas paletas de colores para la aplicación.\nOpción para alternar temas entre claro y oscuro.\nDemás preferencias de visualización como tamaño de escala por ejemplo.\n\n\n\n\nOpciones de Personalización de temas",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Sección Pantalla Principal</span>"
+    ]
+  },
+  {
+    "objectID": "02-pantalla-principal.html#sección-sobre-nosotros",
+    "href": "02-pantalla-principal.html#sección-sobre-nosotros",
+    "title": "2  Sección Pantalla Principal",
+    "section": "2.3 Sección “Sobre Nosotros”",
+    "text": "2.3 Sección “Sobre Nosotros”\nPresenta los objetivos y valores del proyecto ECommerce Sigchos, junto con métricas de impacto y garantías de servicio para los usuarios.\nEsta sección permite:\n\nComprender la misión y el alcance social del proyecto.\nConfiar en la experiencia y escala de operaciones.\nConocer las garantías de seguridad, envío, devoluciones y soporte.\nIdentificar los valores que guían la plataforma.\n\n\n\n\nSección sobre nosotros",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Sección Pantalla Principal</span>"
+    ]
+  },
+  {
+    "objectID": "02-pantalla-principal.html#productos-destacados",
+    "href": "02-pantalla-principal.html#productos-destacados",
+    "title": "2  Sección Pantalla Principal",
+    "section": "2.4 Productos destacados",
+    "text": "2.4 Productos destacados\nMuestra una selección especial de productos locales más populares, elaborados por emprendedores de las comunidades de Sigchos. Los productos destacados son una parte central del catálogo del ecommerce.\nEsta sección permite al usuario:\n\nExplorar los productos más populares y representativos de la región.\nConocer las características básicas de cada producto destacado.\nIdentificar rápidamente ofertas especiales o productos emblemáticos.\nAgregar los productos destacados al carrito de compras de una manera más rápida.\n\n\n\n\nProductos destacados",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Sección Pantalla Principal</span>"
+    ]
+  },
+  {
+    "objectID": "02-pantalla-principal.html#ubicación-y-contacto",
+    "href": "02-pantalla-principal.html#ubicación-y-contacto",
+    "title": "2  Sección Pantalla Principal",
+    "section": "2.5 Ubicación y contacto",
+    "text": "2.5 Ubicación y contacto\nProporciona toda la información necesaria para que los usuarios puedan localizar físicamente la oficina o contactar directamente con el equipo de atención. Incluye datos de ubicación, horarios de atención, acceso rápido a las redes sociales y un formulario de contacto que debe ser llenado con tu Nombre Completo, tu Email y el Mensaje que desees enviar.\n\n\n\nUbicación y Formulario de contacto",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Sección Pantalla Principal</span>"
+    ]
+  },
+  {
+    "objectID": "02-pantalla-principal.html#nuestra-ubicación",
+    "href": "02-pantalla-principal.html#nuestra-ubicación",
+    "title": "2  Sección Pantalla Principal",
+    "section": "2.6 Nuestra ubicación",
+    "text": "2.6 Nuestra ubicación\nProporciona la ubicación exacta en el mapa del Gobierno Autónomo Descentralizado Municipal del cantón Sigchos.\n\n\n\nNuestra ubicación",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Sección Pantalla Principal</span>"
+    ]
+  },
+  {
+    "objectID": "03-cuenta-login.html",
+    "href": "03-cuenta-login.html",
+    "title": "3  Sección Gestión de Cuenta: Registro y Login",
+    "section": "",
+    "text": "3.1 Creación de cuenta\nPermite a los nuevos usuarios registrarse en la plataforma ECommerce Sigchos para acceder a distintas funcionalidades del sistema, como realizar compras y gestionar pedidos.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Sección Gestión de Cuenta: Registro y Login</span>"
+    ]
+  },
+  {
+    "objectID": "03-cuenta-login.html#creación-de-cuenta",
+    "href": "03-cuenta-login.html#creación-de-cuenta",
+    "title": "3  Sección Gestión de Cuenta: Registro y Login",
+    "section": "",
+    "text": "Campos del formulario de registro\n\nInformación personal:\n\nNombre *: Campo obligatorio para el primer nombre (ejemplo: “Erick”)\nApellido *: Campo obligatorio para el apellido (ejemplo: “Moreira”)\nCorreo Electrónico *: Campo para email (ejemplo: “erickmoreira@gmail.com”)\n\nCredenciales de acceso:\n\nNombre de Usuario*: Campo para elegir un nombre de usuario único\nContraseña *: Campo para establecer una contraseña segura\nConfirmar Contraseña *: Campo para verificar la contraseña ingresada\n\n\nNota informativa\n\nTexto: “Al registrarse, usted tendrá acceso completo a la tienda como cliente”\n\nBotón de acción\n\n“Crear Cuenta”: Botón para enviar el formulario y completar el registro.\n\n\n\n\n\nCreación de cuenta",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Sección Gestión de Cuenta: Registro y Login</span>"
+    ]
+  },
+  {
+    "objectID": "03-cuenta-login.html#inicio-de-sesión",
+    "href": "03-cuenta-login.html#inicio-de-sesión",
+    "title": "3  Sección Gestión de Cuenta: Registro y Login",
+    "section": "3.2 Inicio de sesión",
+    "text": "3.2 Inicio de sesión\nPermite a los usuarios registrados acceder a su cuenta personal en la plataforma ECommerce Sigchos para gestionar compras, consultar pedidos, calificar productos, ver historial y guardar favoritos.\n\nFormulario de inicio de sesión\n\nCampo “Usuario”: Para ingresar el nombre de usuario registrado (ejemplo: “eri1”).\nCampo “Contraseña”: Para ingresar la contraseña asociada a la cuenta (es mostrada con puntos por seguridad).\nCasilla de verificación: “Recordar mi usuario”: Opción para recordar el usuario y no volverlo a ingresar siempre.\n\nBotones de acción principal\n\nIniciar Sesión: Botón para enviar las credenciales y acceder a la cuenta\nVolver al Inicio: Botón para regresar a la página principal\n\nEnlaces de recuperación y registro\n\n¿Olvidaste tu contraseña?: Enlace para recuperar o restablecer la contraseña en caso de olvido\nCrear cuenta: Enlace para redirigir a nuevos usuarios al formulario de registro\n\nPie de página institucional\n\n“© 2025 ECommerce Sigchos - Proyecto ESPE”: Información de derechos de autor y afiliación institucional\n\n\n\n\n\nInicio de sesión",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Sección Gestión de Cuenta: Registro y Login</span>"
+    ]
+  },
+  {
+    "objectID": "03-cuenta-login.html#mi-cuenta",
+    "href": "03-cuenta-login.html#mi-cuenta",
+    "title": "3  Sección Gestión de Cuenta: Registro y Login",
+    "section": "3.3 Mi cuenta",
+    "text": "3.3 Mi cuenta\nUna vez iniciada la sesión en la página principal se activa el botón “Mi cuenta” para visualizar datos de mi cuenta como el correo electrónico, mi nombre de usuario, mi ID de usuario y las funcionalidades a las que tengo acceso.\n\n\n\nMi cuenta",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Sección Gestión de Cuenta: Registro y Login</span>"
+    ]
+  },
+  {
+    "objectID": "04-productos.html",
+    "href": "04-productos.html",
+    "title": "4  Sección Productos",
+    "section": "",
+    "text": "4.1 Todos los productos\nSe presenta el catálogo completo de productos disponibles en ECommerce Sigchos, permitiendo a los usuarios explorar, filtrar y seleccionar productos según sus preferencias. La interfaz está dividida en dos áreas principales: los filtros de búsqueda y la visualización principal de todos los productos.\nAl lado derecho también podemos observar un menú desplegable que sirve para filtrar productos por:",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Sección Productos</span>"
+    ]
+  },
+  {
+    "objectID": "04-productos.html#todos-los-productos",
+    "href": "04-productos.html#todos-los-productos",
+    "title": "4  Sección Productos",
+    "section": "",
+    "text": "Área de filtros (lado izquierdo)\n\nBuscar por nombre, descripción…: Puede ingresar palabras clave y filtrar productos por nombre o descripción.\nSeleccionar categoría: Menú desplegable para filtrar por categorías de productos.\nSeleccionar empresa: Menú desplegable para filtrar por emprendedor o empresa productora\nBotón “Limpiar filtros”: Restablece todos los filtros aplicados para ver el catálogo completo\n\n\n\n\n\nFiltrado de productos\n\n\n\nÁrea de productos (lado derecho)\nGrid o lista de productos: Visualización organizada de productos con:\n\nImagen del producto\nNombre del producto\nBreve descripción o características principales\nPrecio\nStock del producto\nBotón “Agregar al carrito”\n\n\n\n\nNombre: A-Z\nNombre: Z-A\nPrecio menor a mayor\nPrecio mayor a menor\n\n\n\n\nTodos los productos",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Sección Productos</span>"
+    ]
+  },
+  {
+    "objectID": "04-productos.html#filtrado-y-búsqueda",
+    "href": "04-productos.html#filtrado-y-búsqueda",
+    "title": "4  Sección Productos",
+    "section": "4.2 Filtrado y búsqueda",
+    "text": "4.2 Filtrado y búsqueda\nMuestra un ejemplo práctico del sistema de filtrado y búsqueda en acción dentro del catálogo de productos. Por ejemplo se realiza una búsqueda de productos yogurt, aplicando filtros para refinar los resultados.\n\n\n\nFiltrado y búsqueda",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Sección Productos</span>"
+    ]
+  },
+  {
+    "objectID": "05-carrito-y-pago.html",
+    "href": "05-carrito-y-pago.html",
+    "title": "5  Sección Carrito y Proceso de Pago",
+    "section": "",
+    "text": "5.1 Agregar producto al carrito\nEl usuario debe pulsar el botón “Agregar” para añadir el producto al carrito de compras, de esta manera se muestra una confirmación visual de que el producto fue agregado correctamente.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Sección Carrito y Proceso de Pago</span>"
+    ]
+  },
+  {
+    "objectID": "05-carrito-y-pago.html#agregar-producto-al-carrito",
+    "href": "05-carrito-y-pago.html#agregar-producto-al-carrito",
+    "title": "5  Sección Carrito y Proceso de Pago",
+    "section": "",
+    "text": "Agregar al carrito",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Sección Carrito y Proceso de Pago</span>"
+    ]
+  },
+  {
+    "objectID": "05-carrito-y-pago.html#gestión-del-carrito",
+    "href": "05-carrito-y-pago.html#gestión-del-carrito",
+    "title": "5  Sección Carrito y Proceso de Pago",
+    "section": "5.2 Gestión del carrito",
+    "text": "5.2 Gestión del carrito\nUna vez agregado todos los productos, se puede dar el click en el ícono del carrito donde se va a mostrar la página del carrito de compras del usuario con todos los productos seleccionados.\n\n\n\nSelección del carrito de compras\n\n\nUna vez accedido a nuestor carrito podemos:\n\nRevisar todos los productos agregados al carrito.\nVerificar el resumen de costos (subtotal, impuestos, envío, total).\nModificar cantidades, eliminar productos o vaciar carrito.\nProceder al proceso de pago seguro.\nContinuar comprando agregando más productos.\nVaciar el carrito.\n\n\n\n\nGestión del carrito",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Sección Carrito y Proceso de Pago</span>"
+    ]
+  },
+  {
+    "objectID": "05-carrito-y-pago.html#proceso-de-pago-checkout",
+    "href": "05-carrito-y-pago.html#proceso-de-pago-checkout",
+    "title": "5  Sección Carrito y Proceso de Pago",
+    "section": "5.3 Proceso de pago (checkout)",
+    "text": "5.3 Proceso de pago (checkout)\n\n5.3.1 Fase 1: Datos de envío\nAl momento de proceder al pago se debe proporcionar información personal y de envío para completar la compra. El sistema garantiza un proceso seguro y protegido para el manejo de datos sensibles.\n\nSección: Información de Envío\nDatos de Envío\n\n“Información Personal”\n\nCampos obligatorios:\n\nNombre*: Campo para ingresar el nombre (ejemplo: “Erick”).\nApellido*: Campo para ingresar el apellido (ejemplo: “Moreira”).\nCédula*: Campo para ingresar el número de identificación (ejemplo: “1315110534”)\nTeléfono*: Campo para ingresar el número de contacto (ejemplo: “0972911176”)\n\nSección: Información de Contacto\n\nEmail*: Campo para ingresar el correo electrónico (ejemplo: “erickmoreira@gmail.com”)\nDirección de Envío*: Campo para ingresar la dirección completa.\n\nAviso de seguridad\n\n“Datos Seguros”: Mensaje que garantiza: “Tus datos serán guardados de forma segura y encriptada para futuras compras”\n\n\n\n\n\nDatos de envío\n\n\n\nConfirmación y navegación\n\n“Continuar a revisión”: Si el formulario fue completado de manera exitosa se muestra el mensaje de validación exitosa.\nBotón “Volver al carrito”: Para regresar y revisar o modificar los productos.\n\n\n\n\n\nDatos de envío (continuación)\n\n\n\n\n5.3.2 Fase 2: Revisión\nSe puede revisar y confirmar todos los detalles de su compra antes de proceder al pago. Es el paso final de verificación donde se muestran los datos del envío, los productos, cantidades y el desglose completo de costos.\n\n\n\nRevisión del pedido\n\n\n\nBotones de acción final\n\n“Continuar al Pago”: Botón principal para avanzar al proceso de pago real.\n“Atrás”: Botón para volver atrás y modificar algo.\n\n\n\n\n\nRevisión del pedido (continuación)\n\n\n\n\n5.3.3 Fase 3: Procesamiento de pago\nEl sistema procesa de forma segura el pago del usuario. Durante esta etapa, se realizan validaciones, conexiones con pasarelas de pago y confirmación de la transacción en tiempo real.\n\nEstado del procesamiento\n\n“Procesando pago…”: Primero se muestra el indicador principal de que la transacción está en curso\n\n\n\n\n\nProcesamiento de pago\n\n\n\nSub-etapas mostradas:\nValidando información: Verificación de datos del usuario y del pedido.\nConectando con el procesador de pagos: Establecimiento de conexión segura con la pasarela.\nFinalizando transacción: Procesamiento final y confirmación.\n\n\nResumen del pedido (lateral derecho)\n\n“Total del pedido”: Por ejemplo: $29.56\nCantidad de productos: Por ejemplo: 4 productos\n\n\n\n\n\nProcesamiento de pago\n\n\n\n\n5.3.4 Fase 4: Confirmación\nSe muestra la confirmación exitosa del pago y se proporciona al usuario su número de orden y el aviso de que recibirá un correo de confirmación.\n\n\n\nConfirmación del pedido\n\n\nEstos son todos los pagos para realizar el pago dentro de la plataforma de Comercio Electrónico para los Emprendimientos del Cantón Sigchos.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Sección Carrito y Proceso de Pago</span>"
+    ]
+  },
+  {
+    "objectID": "06-administracion.html",
+    "href": "06-administracion.html",
+    "title": "6  Sección Administración para Emprendedores",
+    "section": "",
+    "text": "6.1 Panel de Administración\nEsta es la interfaz principal del panel de administración de ECommerce Sigchos, diseñada para que el administrador del sistema gestione todos los aspectos de la plataforma, desde productos y categorías hasta ventas e inventario, incluido un dashboard para observar métricas.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Sección Administración para Emprendedores</span>"
+    ]
+  },
+  {
+    "objectID": "06-administracion.html#panel-de-administración",
+    "href": "06-administracion.html#panel-de-administración",
+    "title": "6  Sección Administración para Emprendedores",
+    "section": "",
+    "text": "Menú principal de gestión (lado izquierdo)\nSecciones disponibles para administrar:\n\nDashboard: Visualización de métricas y estadísticas.\n\nMétricas y estadísticas principales del Dashboard\nTres tarjetas con KPIs clave:\na. Productos Activos\n\n24: Número de productos en curso.\n\nb. Ventas Hoy\n\n8: Número de ventas realizadas en el día actual.\n\nc. Total de Ingresos\n\n$15,480.00: Suma total de ingresos generados durante el mes.\n\n\n\n\n\nPanel de administración principal de ECommerce Sigchos\n\n\n\nUsuarios: Gestión de usuarios registrados en el Ecommerce, permitiendo acciones como agregar un nuevo usuario, ver detalles, editar sus datos, desactivarlo o eliminarlo.\n\n\n\n\nPanel de administración de usuarios de ECommerce Sigchos\n\n\n\nProductos: Gestión del catálogo de productos completo en el Ecommerce, permitiendo acciones como agregar un nuevo producto, ver detalles, editar o eliminarlo.\n\n\n\n\nPanel de administración de productos de ECommerce Sigchos\n\n\n\nCategorías: Administración de categorías de productos del Ecommerce, permitiendo acciones como agregar una nueva categoría, ver detalles, editar o eliminarla.\n\n\n\n\nPanel de administración de categorías de ECommerce Sigchos\n\n\n\nEmpresas: Gestión de emprendedores/empresas asociadas, permitiendo acciones como agregar una nueva empresa, ver detalles, editar o eliminarla.\n\n\n\n\nPanel de administración principal de empresas de ECommerce Sigchos\n\n\n\nInventario: Control de stock y disponibilidad, permitiendo acciones como editar el inventario o realizar un ajuste rápido, además el administrador tiene la opción extra de realizar un ajuste masivo.\n\n\n\n\nPanel de administración principal de inventario de ECommerce Sigchos\n\n\n\nVentas: Visualización y gestión de pedidos para realizar seguimiento de los pedidos completados, cancelados, etc. Además permite acciones como como ver detalles, completar la venta y cancelarla.\n\n\n\n\nPanel de administración principal de ventas de ECommerce Sigchos\n\n\n\n6.1.1 Función:\nEn resumen, este panel permite al administrador:\n\nAcceder a todas las herramientas de gestión de la plataforma.\nMonitorear el desempeño comercial en tiempo real.\nGestionar el catálogo completo de productos.\nAdministrar empresas y categorías asociadas.\nControlar inventarios y disponibilidad de productos.\nSupervisar y procesar ventas y pedidos.\nVer métricas clave de desempeño del negocio.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Sección Administración para Emprendedores</span>"
+    ]
+  },
+  {
+    "objectID": "referencias.html",
+    "href": "referencias.html",
+    "title": "Referencias",
+    "section": "",
+    "text": "Documentación del Proyecto\nRepositorio GitHub",
+    "crumbs": [
+      "Referencias"
+    ]
+  },
+  {
+    "objectID": "referencias.html#documentación-del-proyecto",
+    "href": "referencias.html#documentación-del-proyecto",
+    "title": "Referencias",
+    "section": "",
+    "text": "Código Fuente: https://github.com/BrayanDaniel/TrabajoTitulacion\nLicencia: Trabajo de Titulación - GAD Municipal del Cantón Sigchos\nAutor: Darwin Brayan Daniel Patiño\nAño: 2024-2025",
+    "crumbs": [
+      "Referencias"
+    ]
+  }
+]

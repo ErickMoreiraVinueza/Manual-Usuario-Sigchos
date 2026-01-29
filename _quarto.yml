@@ -1,0 +1,61 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "Manual de Usuario"
+  subtitle: "Guía de uso del Sistema de Comercio Electrónico para los Emprendimientos del Cantón Sigchos"
+  author:
+    - name: "Erick Moreira"
+  date: today
+  date-format: "D MMMM YYYY"
+  cover-image: "imagenes/sigchos1.png"
+
+  chapters:
+    - index.qmd
+    - 01-introduccion.qmd
+    - 02-pantalla-principal.qmd
+    - 03-cuenta-login.qmd
+    - 04-productos.qmd
+    - 05-carrito-y-pago.qmd
+    - 06-administracion.qmd
+    - referencias.qmd
+
+format:
+  html:
+    theme:
+      light: [cosmo, custom.scss]
+    page-layout: article
+    toc: true
+    toc-depth: 3
+    toc-location: right
+    number-sections: true
+    code-fold: false
+    code-tools: true
+    css: custom.scss
+    include-after-body:
+      text: |
+        <div style="position: fixed; bottom: 60px; right: 270px; z-index: 50;">
+          <img src="imagenes/sigchos1.png" alt="GAD Municipal del Cantón Sigchos" style="height: 60px; opacity: 0.8; max-width: 100%;">
+        </div>
+  pdf:
+    documentclass: book
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    colorlinks: true
+    linkcolor: municipioVerde
+    urlcolor: municipioVerde
+    citecolor: municipioVerde
+    geometry:
+      - margin=2.5cm
+    fig-pos: 'H'
+    include-in-header:
+      text: |
+        \usepackage{fancyhdr}
+        \usepackage{graphicx}
+        \usepackage{xcolor}
+        \definecolor{municipioVerde}{RGB}{49,192,144}
+        \definecolor{municipioBlanco}{RGB}{255,255,255}
+
+lang: es

@@ -1,0 +1,48 @@
+# Prefacio {.unnumbered}
+
+::: {.callout-note}
+## Proyecto del GAD Municipal del Cantón Sigchos
+
+Este proyecto fue desarrollado como trabajo de titulación para el **Gobierno Autónomo Descentralizado Municipal del Cantón Sigchos**, provincia de Cotopaxi, Ecuador.
+
+**Repositorio:** <https://github.com/BrayanDaniel/TrabajoTitulacion>
+:::
+
+Este manual describe las principales pantallas, flujos de usuario y funcionalidades básicas para usar la plataforma: creación de cuenta, búsqueda y compra de productos, gestión del carrito y el proceso de pago, además del panel de administración para emprendedores.
+
+## Propósito del Manual
+
+Este manual de usuario pretende brindar instrucciones claras y prácticas para interactuar con la plataforma de comercio electrónico: navegación, búsqueda, compra y administración básica.
+
+## Contenido
+
+- Pantalla principal y personalización
+- Gestión de cuentas (registro, inicio de sesión, perfil)
+- Visualización y filtrado de productos
+- Carrito de compras y proceso de pago (envío, revisión, pago, confirmación)
+- Panel de administración: dashboard y estadísticas de ventas
+
+## Audiencia
+
+Este manual está dirigido a:
+
+- **Usuarios finales** que realizarán compras.
+- **Emprendedores** que administran su catálogo y ventas.
+
+## Requisitos Previos
+
+Para trabajar con este sistema se requiere conocimientos en:
+
+- Programación en Java (Spring Boot, JPA)
+- Desarrollo frontend con React y Next.js
+- Bases de datos relacionales (PostgreSQL)
+- Arquitectura de microservicios
+- Control de versiones con Git
+
+## Versión del Manual
+
+- **Versión: 1.0.1**
+
+*Desarrollado para el GAD Municipal del Cantón Sigchos*
+
+*Última actualización: hoy*

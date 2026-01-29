@@ -1,0 +1,26 @@
+{
+  "index.qmd": {
+    "index.html": "7d4bf428"
+  },
+  "01-introduccion.qmd": {
+    "01-introduccion.html": "0c404ae3"
+  },
+  "02-pantalla-principal.qmd": {
+    "02-pantalla-principal.html": "3a52dda5"
+  },
+  "03-cuenta-login.qmd": {
+    "03-cuenta-login.html": "50c8aca4"
+  },
+  "04-productos.qmd": {
+    "04-productos.html": "5da14445"
+  },
+  "05-carrito-y-pago.qmd": {
+    "05-carrito-y-pago.html": "394a42e1"
+  },
+  "06-administracion.qmd": {
+    "06-administracion.html": "7ddfd983"
+  },
+  "referencias.qmd": {
+    "referencias.html": "4eb4ef01"
+  }
+}

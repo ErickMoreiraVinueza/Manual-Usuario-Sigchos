@@ -1,0 +1,97 @@
+# Sección Carrito y Proceso de Pago
+
+## Agregar producto al carrito
+
+El usuario debe pulsar el botón "Agregar" para añadir el producto al carrito de compras, de esta manera se muestra una confirmación visual de que el producto fue agregado correctamente.
+
+![Agregar al carrito](imagenes/agregarproductocarrito.png)
+
+## Gestión del carrito
+
+Una vez agregado todos los productos, se puede dar el click en el ícono del carrito donde se va a mostrar la página del carrito de compras del usuario con todos los productos seleccionados.
+
+![Selección del carrito de compras](imagenes/seleccioncarrito.png)
+
+Una vez accedido a nuestor carrito podemos:
+
+- Revisar todos los productos agregados al carrito.
+- Verificar el resumen de costos (subtotal, impuestos, envío, total).
+- Modificar cantidades, eliminar productos o vaciar carrito.
+- Proceder al proceso de pago seguro.
+- Continuar comprando agregando más productos.
+- Vaciar el carrito.
+
+![Gestión del carrito](imagenes/gestioncarrito.png)
+
+## Proceso de pago (checkout)
+
+### Fase 1: Datos de envío
+
+Al momento de proceder al pago se debe proporcionar información personal y de envío para completar la compra. El sistema garantiza un proceso seguro y protegido para el manejo de datos sensibles.
+
+1. **Sección: Información de Envío**
+
+   **Datos de Envío**
+   - **"Información Personal"**
+
+    Campos obligatorios:
+   - **Nombre***: Campo para ingresar el nombre (ejemplo: "Erick").
+   - **Apellido***: Campo para ingresar el apellido (ejemplo: "Moreira").
+   - **Cédula***: Campo para ingresar el número de identificación (ejemplo: "1315110534")
+   - **Teléfono***: Campo para ingresar el número de contacto (ejemplo: "0972911176")
+
+2. **Sección: Información de Contacto**
+   - **Email***: Campo para ingresar el correo electrónico (ejemplo: "erickmoreira@gmail.com")
+   - **Dirección de Envío***: Campo para ingresar la dirección completa.
+
+3. **Aviso de seguridad**
+   - **"Datos Seguros"**: Mensaje que garantiza: "Tus datos serán guardados de forma segura y encriptada para futuras compras"
+
+![Datos de envío](imagenes/datosenvio.png)
+
+4. **Confirmación y navegación**
+   - **"Continuar a revisión"**: Si el formulario fue completado de manera exitosa se muestra el mensaje de validación exitosa.
+   - **Botón "Volver al carrito"**: Para regresar y revisar o modificar los productos.
+
+![Datos de envío (continuación)](imagenes/datosenvio2.png)
+
+### Fase 2: Revisión
+
+Se puede revisar y confirmar todos los detalles de su compra antes de proceder al pago. Es el paso final de verificación donde se muestran los datos del envío, los productos, cantidades y el desglose completo de costos.
+
+![Revisión del pedido](imagenes/revision.png)
+
+1. **Botones de acción final**
+    - **"Continuar al Pago"**: Botón principal para avanzar al proceso de pago real.
+    - **"Atrás"**: Botón para volver atrás y modificar algo.
+
+![Revisión del pedido (continuación)](imagenes/revision2.png)
+
+### Fase 3: Procesamiento de pago
+
+El sistema procesa de forma segura el pago del usuario. Durante esta etapa, se realizan validaciones, conexiones con pasarelas de pago y confirmación de la transacción en tiempo real.
+
+1. **Estado del procesamiento**
+   - **"Procesando pago..."**: Primero se muestra el indicador principal de que la transacción está en curso
+
+![Procesamiento de pago](imagenes/procesamientopago.png)
+
+   - **Sub-etapas mostradas**:
+
+   - **Validando información**: Verificación de datos del usuario y del pedido.
+   - **Conectando con el procesador de pagos**: Establecimiento de conexión segura con la pasarela.
+   - **Finalizando transacción**: Procesamiento final y confirmación.
+
+2. **Resumen del pedido (lateral derecho)**
+    - **"Total del pedido"**: Por ejemplo: $29.56
+    - **Cantidad de productos**: Por ejemplo: 4 productos
+
+![Procesamiento de pago](imagenes/procesamientopago2.png)
+
+### Fase 4: Confirmación
+
+Se muestra la confirmación exitosa del pago y se proporciona al usuario su número de orden y el aviso de que recibirá un correo de confirmación.
+
+![Confirmación del pedido](imagenes/confirmacion.png)
+
+Estos son todos los pagos para realizar el pago dentro de la plataforma de Comercio Electrónico para los Emprendimientos del Cantón Sigchos.
